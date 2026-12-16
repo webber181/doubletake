@@ -1,0 +1,6 @@
+[
+  { "name": "1-kyoto.jpg", "query": "?shot=kyoto&seed=7" },
+  { "name": "2-reef.jpg", "query": "?shot=reef&seed=7" },
+  { "name": "3-street.jpg", "query": "?shot=street&seed=7" },
+  { "name": "4-complete.jpg", "query": "?shot=complete&seed=7" }
+]
